@@ -9,7 +9,7 @@ A distributed computing application designed to process video files and detect f
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 The system follows a **Master-Worker** architecture:
 
@@ -30,7 +30,7 @@ graph TD
     F -->|Download| A
 ```
 
-## 🚀 Key Features
+##  Key Features
 
 - **Distributed Frame Processing:** Dynamically partitions video data and distributes it across available CPU cores using MPI Scatter/Gather operations.
 - **Real-time Face Detection:** Utilizes OpenCV's Haar Cascade classifiers for robust facial feature recognition.
@@ -45,7 +45,7 @@ graph TD
 - **Web Framework:** Flask
 - **Frontend:** HTML5, CSS3 (Vanilla), JavaScript
 
-## 📥 Installation
+##  Installation
 
 1. **Install MS-MPI:**
    Download and install the [MS-MPI SDK and Runtime](https://learn.microsoft.com/en-us/message-passing-interface/microsoft-mpi) from Microsoft.
@@ -61,7 +61,7 @@ graph TD
    pip install -r requirements.txt
    ```
 
-## 🖥️ Usage
+##  Usage
 
 1. **Start the Web Interface:**
    ```bash
@@ -75,7 +75,7 @@ graph TD
 
 ---
 
-## 📊 Performance Analysis
+##  Performance Analysis
 
 The project demonstrates the core principles of **Amdahl's Law**. By increasing the number of processes (processes $N$), the execution time $T$ decreases as:
 
@@ -85,5 +85,5 @@ Where $T_{overhead}$ includes the time taken for frame extraction, MPI communica
 
 ---
 
-## 📄 License
+##  License
 Distributed under the MIT License.
